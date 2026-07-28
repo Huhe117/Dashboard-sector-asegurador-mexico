@@ -10,8 +10,6 @@ El objetivo es transformar información financiera en indicadores visuales que p
 
 # 📷 Vista del Dashboard
 
-> **(Aquí insertaremos la imagen del dashboard)**
-
 ![Dashboard](Ejecutivo%20del%20Sector%20Asegurador%20Mexicano.png)
 
 ---
