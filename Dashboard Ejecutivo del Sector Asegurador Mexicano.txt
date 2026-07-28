@@ -1,0 +1,21 @@
+Proyecto 01
+
+Dashboard Ejecutivo del Sector Asegurador Mexicano
+
+Objetivo
+
+Analizar la evolución financiera del sector asegurador mexicano entre 2019 y 2024 mediante indicadores clave, rankings y visualizaciones ejecutivas desarrolladas en Power BI.
+
+Tecnologías
+
+Power BI
+Power Query
+DAX
+
+KPIs
+
+Prima Emitida
+Prima Retenida
+Utilidad
+Gastos
+Productos Financieros
